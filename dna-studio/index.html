@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-fr="DNA Studio — Outil privé de Souf DNA" data-en="DNA Studio — Souf DNA private tool">DNA Studio — Outil privé de Souf DNA</title>
+<meta name="description" content="DNA Studio est l'outil interne et privé de Souf DNA pour piloter son activité de créateur de contenu.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://soufdna.com/dna-studio">
+<style>
+:root{--bg:#fafaf9;--ink:#111;--mut:#5c5c5c;--line:#e4e4e2;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e0e;--ink:#f2f2f2;--mut:#a3a3a3;--line:#262626;--card:#151515}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit;text-underline-offset:3px}
+header,main,footer{max-width:780px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:26px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;letter-spacing:.08em;text-decoration:none;font-size:15px}
+.brand span{color:var(--mut);font-weight:500;letter-spacing:.02em}
+nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+nav a{text-decoration:none;color:var(--mut)}nav a[aria-current]{color:var(--ink);font-weight:600}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:4px 11px;font-size:13px;color:var(--mut)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+main{padding-top:34px;padding-bottom:56px}
+h1{font-size:34px;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+h2{font-size:20px;margin:38px 0 10px;letter-spacing:-.01em}
+h3{font-size:16px;margin:22px 0 6px}
+.lead{font-size:18px;color:var(--mut);margin:0 0 22px}
+.meta{font-size:13px;color:var(--mut)}
+.note{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px 16px;margin:18px 0}
+.note b{display:block;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0;display:block;overflow-x:auto}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;white-space:nowrap}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:1px 5px;word-break:break-all}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0}
+.cell{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px 16px}
+.cell b{display:block;margin-bottom:4px}
+ul,ol{padding-left:22px}li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding-top:18px;padding-bottom:36px;font-size:13px;color:var(--mut);display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+footer nav{font-size:13px}
+[data-lang]{display:none}
+html[lang=fr] [data-lang=fr],html[lang=en] [data-lang=en]{display:block}
+html[lang=fr] span[data-lang=fr],html[lang=en] span[data-lang=en]{display:inline}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+@media print{[data-lang]{display:block!important}.lang{display:none}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="/dna-studio">DNA STUDIO <span>· Souf DNA</span></a>
+<nav><a href="/dna-studio" aria-current="page"><span data-lang="fr">Présentation</span><span data-lang="en">Overview</span></a><a href="/dna-studio/privacy"><span data-lang="fr">Confidentialité</span><span data-lang="en">Privacy</span></a><a href="/dna-studio/terms"><span data-lang="fr">Conditions</span><span data-lang="en">Terms</span></a><span class="lang" role="group" aria-label="Langue / Language"><button type="button" data-set="fr" aria-pressed="true">FR</button><button type="button" data-set="en" aria-pressed="false">EN</button></span></nav>
+</header>
+<main>
+<section data-lang="fr">
+<p class="meta">Outil privé · Usage interne</p>
+<h1>DNA Studio</h1>
+<p class="lead">DNA Studio est l'outil interne et privé avec lequel Souf DNA (SOUF DNA CORP) pilote son activité de créateur de contenu : idées, scripts, planning éditorial, suivi des performances de ses propres chaînes et suivi de ses revenus.</p>
+
+<div class="note"><b>Application privée, à usage unique</b>DNA Studio n'est ni vendu, ni proposé au public, ni ouvert à l'inscription. Il est utilisé uniquement par le propriétaire de la chaîne YouTube Souf DNA, avec ses propres comptes. Aucune autre personne ne se connecte à l'application et aucune donnée d'autres utilisateurs n'est collectée.</div>
+
+<h2>À quoi sert DNA Studio</h2>
+<div class="grid">
+<div class="cell"><b>Création</b>Organiser les idées de contenu, rédiger les scripts et préparer les tournages.</div>
+<div class="cell"><b>Planification</b>Construire le calendrier éditorial et suivre la production de chaque contenu.</div>
+<div class="cell"><b>Performance</b>Comprendre quelles vidéos de ses propres chaînes fonctionnent, et pourquoi.</div>
+<div class="cell"><b>Activité</b>Suivre ses propres revenus de créateur, en distinguant l'estimé de l'encaissé.</div>
+</div>
+
+<h2>Utilisation des services Google</h2>
+<p>Pour la partie « Performance » et « Activité », DNA Studio lit, en <b>lecture seule</b>, les statistiques de la chaîne YouTube du propriétaire et les paiements de son compte AdSense. Ces données sont récupérées par un script Google Apps Script exécuté dans le compte Google du propriétaire, puis écrites dans une feuille Google Sheets privée qui lui appartient.</p>
+<table>
+<thead><tr><th>Service Google</th><th>Utilisation dans DNA Studio</th></tr></thead>
+<tbody>
+<tr><td>YouTube Data API</td><td>Nombre d'abonnés, de vues et de vidéos de la chaîne ; titre, date et durée de ses vidéos.</td></tr>
+<tr><td>YouTube Analytics API et YouTube Reporting API</td><td>Vues, durée de visionnage, rétention, sources de trafic, formats et impressions des miniatures de ses vidéos ; revenus estimés de la chaîne.</td></tr>
+<tr><td>AdSense Management API</td><td>Liste des paiements émis par Google et solde non payé, pour savoir ce qui a réellement été versé.</td></tr>
+<tr><td>Google Sheets API</td><td>Création et mise à jour d'une seule feuille privée, « DNA Studio – YouTube », dans le Google Drive du propriétaire.</td></tr>
+</tbody>
+</table>
+<p>DNA Studio ne publie rien, ne modifie rien sur YouTube ou AdSense, n'envoie aucun message et n'utilise pas ces données à des fins publicitaires. Le détail complet figure dans la <a href="/dna-studio/privacy">politique de confidentialité</a>.</p>
+
+<h2>Analyse avec Claude</h2>
+<p>Le propriétaire utilise Claude, l'assistant d'Anthropic, pour importer les données de sa feuille dans son tableau de bord et obtenir des analyses : quels sujets et quels formats fonctionnent le mieux, comment évoluent ses revenus. Ces données ne servent qu'à produire ces analyses pour lui, et jamais à entraîner des modèles d'intelligence artificielle généralistes.</p>
+
+<h2>Documents</h2>
+<ul>
+<li><a href="/dna-studio/privacy">Politique de confidentialité</a></li>
+<li><a href="/dna-studio/terms">Conditions d'utilisation</a></li>
+</ul>
+<p>Contact : <a href="mailto:contact@soufdna.com">contact@soufdna.com</a></p>
+</section>
+
+<section data-lang="en">
+<p class="meta">Private tool · Internal use</p>
+<h1>DNA Studio</h1>
+<p class="lead">DNA Studio is the private, internal tool that Souf DNA (SOUF DNA CORP) uses to run its content-creator business: content ideas, scripts, editorial planning, performance tracking for its own channels, and tracking of its own revenue.</p>
+
+<div class="note"><b>Private, single-user application</b>DNA Studio is not sold, not offered to the public and has no sign-up. It is used only by the owner of the Souf DNA YouTube channel, with the owner's own accounts. No one else signs in to the application, and no data about other users is collected.</div>
+
+<h2>What DNA Studio is for</h2>
+<div class="grid">
+<div class="cell"><b>Creation</b>Organize content ideas, write scripts and prepare shoots.</div>
+<div class="cell"><b>Planning</b>Build the editorial calendar and follow each piece of content through production.</div>
+<div class="cell"><b>Performance</b>Understand which videos on the owner's own channels work, and why.</div>
+<div class="cell"><b>Business</b>Track the owner's own creator revenue, keeping estimated revenue separate from money actually received.</div>
+</div>
+
+<h2>Use of Google services</h2>
+<p>For the Performance and Business features, DNA Studio reads, with <b>read-only</b> access, the statistics of the owner's YouTube channel and the payments of the owner's AdSense account. This data is retrieved by a Google Apps Script running in the owner's Google account, then written to a private Google Sheets spreadsheet that the owner owns.</p>
+<table>
+<thead><tr><th>Google service</th><th>Use in DNA Studio</th></tr></thead>
+<tbody>
+<tr><td>YouTube Data API</td><td>The channel's subscriber, view and video counts; title, publication date and duration of its videos.</td></tr>
+<tr><td>YouTube Analytics API and YouTube Reporting API</td><td>Views, watch time, retention, traffic sources, formats and thumbnail impressions for the channel's videos; the channel's estimated revenue.</td></tr>
+<tr><td>AdSense Management API</td><td>The list of payments issued by Google and the unpaid balance, to know what has actually been paid out.</td></tr>
+<tr><td>Google Sheets API</td><td>Creating and updating a single private spreadsheet, “DNA Studio – YouTube”, in the owner's Google Drive.</td></tr>
+</tbody>
+</table>
+<p>DNA Studio does not publish or change anything on YouTube or AdSense, sends no messages, and does not use this data for advertising. Full details are in the <a href="/dna-studio/privacy">Privacy Policy</a>.</p>
+
+<h2>Analysis with Claude</h2>
+<p>The owner uses Claude, Anthropic's AI assistant, to import the spreadsheet data into the owner's dashboard and to get analyses: which topics and formats perform best, and how revenue is evolving. This data is used only to produce these analyses for the owner, and never to train generalized artificial-intelligence models.</p>
+
+<h2>Documents</h2>
+<ul>
+<li><a href="/dna-studio/privacy">Privacy Policy</a></li>
+<li><a href="/dna-studio/terms">Terms of Service</a></li>
+</ul>
+<p>Contact: <a href="mailto:contact@soufdna.com">contact@soufdna.com</a></p>
+</section>
+
+</main>
+<footer>
+<span>© 2026 Souf DNA · SOUF DNA CORP · Vancouver, Canada · <a href="mailto:contact@soufdna.com">contact@soufdna.com</a></span>
+<nav><a href="/dna-studio" aria-current="page"><span data-lang="fr">Présentation</span><span data-lang="en">Overview</span></a><a href="/dna-studio/privacy"><span data-lang="fr">Confidentialité</span><span data-lang="en">Privacy</span></a><a href="/dna-studio/terms"><span data-lang="fr">Conditions</span><span data-lang="en">Terms</span></a><a href="https://soufdna.com">soufdna.com</a></nav>
+</footer>
+<script>
+(function(){var q=new URLSearchParams(location.search).get('lang');var s=null;try{s=localStorage.getItem('dna-lang')}catch(e){}
+var l=q==='en'||q==='fr'?q:(s||((navigator.language||'fr').toLowerCase().indexOf('fr')===0?'fr':'en'));set(l);
+function set(v){document.documentElement.lang=v;document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===v)});
+var t=document.querySelector('title');if(t&&t.dataset[v])t.textContent=t.dataset[v];try{localStorage.setItem('dna-lang',v)}catch(e){}}
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});})();
+</script>
+</body>
+</html>
