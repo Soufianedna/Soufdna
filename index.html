@@ -4,86 +4,86 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Souf DNA — Vie au Canada</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300;1,9..144,400&family=DM+Mono:ital@0;1&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..400&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --black:#101820;--black2:#16212B;--card:#1B2733;--card-h:#213040;
-  --red:#D71920;--red2:#B5141B;
-  --cream:#F5F3EE;--white:#F5F3EE;
+  --black:#11161C;--black2:#192028;--card:#1E262F;--card-h:#262F3A;
+  --red:#B93F24;--red2:#9A3219;
+  --cream:#F5F1E8;--white:#F5F1E8;
   --mid:#8A94A0;--dim:#34414E;
-  --border:rgba(245,243,238,0.08);
-  --c-rgb:245,243,238;--l-rgb:245,243,238;
+  --border:rgba(245,241,232,0.08);
+  --c-rgb:245,241,232;--l-rgb:245,241,232;
 }
 /* Sections claires : fond crème, textes encre */
 .light,section.light.alt{
-  --black:#F5F3EE;--black2:#FFFFFF;--card:#FFFFFF;--card-h:#FBFAF7;
-  --white:#101820;--cream:#101820;--mid:#737373;--dim:#C9C3B6;
-  --border:#DBD6CB;--c-rgb:16,24,32;--l-rgb:16,24,32;
-  background:#F5F3EE !important;color:#101820;
+  --black:#F5F1E8;--black2:#FFFFFF;--card:#FFFFFF;--card-h:#FBFAF7;
+  --white:#11161C;--cream:#11161C;--mid:#737373;--dim:#C9C3B6;
+  --border:#DDD5C6;--c-rgb:17,22,28;--l-rgb:17,22,28;
+  background:#F5F1E8 !important;color:#11161C;
 }
 /* La fenêtre d'article reste sombre */
-#article-modal{--white:#F5F3EE;--cream:#F5F3EE;--mid:#8A94A0;--dim:#34414E;--card:#1B2733;--border:rgba(245,243,238,0.08);--c-rgb:245,243,238;--l-rgb:245,243,238;color:#F5F3EE}
+#article-modal{--white:#F5F1E8;--cream:#F5F1E8;--mid:#8A94A0;--dim:#34414E;--card:#1E262F;--border:rgba(245,241,232,0.08);--c-rgb:245,241,232;--l-rgb:245,241,232;color:#F5F1E8}
 /* Boutons rouges : texte toujours blanc */
 .btn-red,.nav-cta,.tier-cta,.form-submit{color:#fff !important}
 .s-title em{color:var(--red) !important;opacity:.9}
 html{scroll-behavior:smooth}
-body{background:var(--black);color:var(--white);font-family:'Lora',serif;overflow-x:hidden;cursor:none}
+body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;overflow-x:hidden;cursor:none}
 #cur{position:fixed;width:10px;height:10px;background:var(--red);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference}
-#cur-ring{position:fixed;width:40px;height:40px;border:1px solid rgba(215,25,32,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s}
+#cur-ring{position:fixed;width:40px;height:40px;border:1px solid rgba(185,63,36,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s}
 body:has(a:hover) #cur{transform:translate(-50%,-50%) scale(2.5)}
 body:has(a:hover) #cur-ring{width:60px;height:60px;border-color:var(--red)}
 
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:500;display:flex;justify-content:space-between;align-items:center;padding:22px 56px;backdrop-filter:blur(20px);background:rgba(16,24,32,.92);border-bottom:1px solid var(--border);transition:padding .4s}
+nav{position:fixed;top:0;left:0;right:0;z-index:500;display:flex;justify-content:space-between;align-items:center;padding:22px 56px;backdrop-filter:blur(20px);background:rgba(17,22,28,.92);border-bottom:1px solid var(--border);transition:padding .4s}
 nav.scrolled{padding:14px 56px}
 .nav-logo{font-family:'Fraunces',serif;font-size:20px;font-weight:700;color:var(--white);text-decoration:none}
 .nav-logo span{color:var(--red)}
 .nav-links{display:flex;gap:32px;list-style:none}
-.nav-links a{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.18em;color:var(--mid);text-decoration:none;text-transform:uppercase;transition:color .25s}
+.nav-links a{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.07em;color:var(--mid);text-decoration:none;text-transform:uppercase;transition:color .25s}
 .nav-links a:hover{color:var(--white)}
-.nav-cta{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;padding:10px 22px;background:var(--red);color:var(--white);border:none;cursor:none;transition:background .25s;text-decoration:none}
+.nav-cta{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:10px 22px;background:var(--red);color:var(--white);border:none;cursor:none;transition:background .25s;text-decoration:none}
 .nav-cta:hover{background:var(--red2)}
 
 /* HERO */
 .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 56px 80px;position:relative;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 75% 40%,rgba(215,25,32,.07) 0%,transparent 65%),radial-gradient(ellipse 40% 50% at 10% 80%,rgba(215,25,32,.04) 0%,transparent 60%),var(--black)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 55% 70% at 75% 40%,rgba(185,63,36,.07) 0%,transparent 65%),radial-gradient(ellipse 40% 50% at 10% 80%,rgba(185,63,36,.04) 0%,transparent 60%),var(--black)}
 .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(var(--l-rgb),.02) 1px,transparent 1px),linear-gradient(90deg,rgba(var(--l-rgb),.02) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 30%,transparent 100%)}
 .hero-topbar{position:absolute;top:110px;left:56px;right:56px;display:flex;justify-content:space-between;align-items:center;z-index:2}
-.hero-location{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.25em;color:var(--mid);text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.hero-location{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.10em;color:var(--mid);text-transform:uppercase;display:flex;align-items:center;gap:8px}
 .hero-location::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--red);animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(215,25,32,.5)}50%{box-shadow:0 0 0 8px rgba(215,25,32,0)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(185,63,36,.5)}50%{box-shadow:0 0 0 8px rgba(185,63,36,0)}}
 .hero-stats{display:flex;gap:40px}
 .hero-stat-num{font-family:'Fraunces',serif;font-size:20px;font-weight:700;color:var(--white);line-height:1}
-.hero-stat-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:var(--mid);text-transform:uppercase;margin-top:3px}
+.hero-stat-label{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:var(--mid);text-transform:uppercase;margin-top:3px}
 .hero-content{position:relative;z-index:2;max-width:1100px}
-.hero-eyebrow{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.3em;color:var(--red);text-transform:uppercase;margin-bottom:24px;opacity:0;animation:fadeUp .7s ease .3s forwards;display:flex;align-items:center;gap:14px}
+.hero-eyebrow{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.12em;color:var(--red);text-transform:uppercase;margin-bottom:24px;opacity:0;animation:fadeUp .7s ease .3s forwards;display:flex;align-items:center;gap:14px}
 .hero-eyebrow::before{content:'';width:32px;height:1px;background:var(--red)}
 .hero-title{font-family:'Fraunces',serif;font-size:clamp(60px,9vw,140px);font-weight:700;line-height:.9;letter-spacing:-.03em;color:var(--white);opacity:0;animation:fadeUp .9s ease .5s forwards}
 .hero-title em{font-style:italic;font-weight:300;color:var(--red);display:block;margin-left:clamp(40px,8vw,120px)}
 .hero-desc{margin-top:36px;max-width:480px;font-size:17px;line-height:1.75;color:rgba(var(--c-rgb),.6);opacity:0;animation:fadeUp .9s ease .7s forwards}
 .hero-actions{margin-top:48px;display:flex;gap:20px;align-items:center;opacity:0;animation:fadeUp .9s ease .9s forwards}
-.btn{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:16px 32px;text-decoration:none;cursor:none;transition:all .25s;display:inline-block;border:1px solid transparent}
+.btn{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:16px 32px;text-decoration:none;cursor:none;transition:all .25s;display:inline-block;border:1px solid transparent}
 .btn-red{background:var(--red);color:var(--white);border-color:var(--red)}
 .btn-red:hover{background:var(--red2);transform:translateY(-2px)}
 .btn-outline{background:transparent;color:var(--mid);border-color:var(--dim)}
 .btn-outline:hover{color:var(--white);border-color:rgba(var(--l-rgb),.3)}
 .hero-socials{position:absolute;right:56px;bottom:80px;z-index:2;display:flex;flex-direction:column;gap:16px;align-items:center}
 .hero-socials::after{content:'';width:1px;height:60px;background:linear-gradient(to bottom,var(--dim),transparent);margin-top:8px}
-.social-icon{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:var(--mid);text-decoration:none;text-transform:uppercase;writing-mode:vertical-rl;transition:color .25s}
+.social-icon{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:var(--mid);text-decoration:none;text-transform:uppercase;writing-mode:vertical-rl;transition:color .25s}
 .social-icon:hover{color:var(--red)}
 
 /* TICKER */
 .ticker{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:13px 0;background:var(--black2)}
 .ticker-track{display:flex;animation:tick 30s linear infinite;white-space:nowrap}
-.ticker-item{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;color:var(--dim);padding:0 48px;text-transform:uppercase}
+.ticker-item{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.08em;color:var(--dim);padding:0 48px;text-transform:uppercase}
 .ticker-item b{color:var(--red);font-weight:400;margin:0 6px}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* COMMON SECTION */
 .section{padding:120px 56px}
 .section.alt{background:var(--black2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-.s-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.3em;color:var(--red);text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.s-label{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.12em;color:var(--red);text-transform:uppercase;margin-bottom:16px;display:flex;align-items:center;gap:12px}
 .s-label::before{content:'';width:24px;height:1px;background:var(--red)}
 .s-title{font-family:'Fraunces',serif;font-size:clamp(36px,5vw,64px);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--white)}
 .s-title em{font-style:italic;font-weight:300;color:rgba(var(--c-rgb),.4)}
@@ -99,20 +99,20 @@ nav.scrolled{padding:14px 56px}
 
 /* GUIDE */
 .guide-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start;margin-top:72px}
-.guide-cover-img{width:100%;border:1px solid rgba(215,25,32,.2);display:block}
+.guide-cover-img{width:100%;border:1px solid rgba(185,63,36,.2);display:block}
 .guide-tiers{display:flex;flex-direction:column;gap:3px}
 .tier{background:var(--card);border:1px solid var(--border);padding:28px 32px;cursor:none;transition:border-color .3s,background .3s;position:relative;overflow:hidden}
 .tier::after{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--red);transform:scaleY(0);transform-origin:bottom;transition:transform .4s cubic-bezier(.23,1,.32,1)}
-.tier:hover{border-color:rgba(215,25,32,.3);background:var(--card-h)}
+.tier:hover{border-color:rgba(185,63,36,.3);background:var(--card-h)}
 .tier:hover::after{transform:scaleY(1)}
 .tier-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.tier-name{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;color:var(--red);text-transform:uppercase}
+.tier-name{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.08em;color:var(--red);text-transform:uppercase}
 .tier-price{font-family:'Fraunces',serif;font-size:26px;font-weight:700;color:var(--white)}
 .tier-tagline{font-size:13px;line-height:1.6;color:rgba(var(--c-rgb),.6);margin-bottom:14px;font-style:italic}
 .tier-features{display:flex;flex-direction:column;gap:6px;margin-top:10px}
 .tier-feat{font-size:12px;line-height:1.5;color:rgba(var(--c-rgb),.55);padding-left:14px;position:relative}
 .tier-feat::before{content:'—';position:absolute;left:0;color:var(--red);font-size:10px}
-.tier-cta{display:inline-block;margin-top:16px;padding:11px 24px;background:var(--red);color:var(--white);font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;cursor:none;transition:background .25s}
+.tier-cta{display:inline-block;margin-top:16px;padding:11px 24px;background:var(--red);color:var(--white);font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:none;transition:background .25s}
 .tier-cta:hover{background:var(--red2)}
 .guide-intro{font-size:17px;line-height:1.8;color:rgba(var(--c-rgb),.6);font-style:italic;margin-bottom:40px}
 
@@ -122,33 +122,33 @@ nav.scrolled{padding:14px 56px}
 .yt-avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;flex-shrink:0}
 .yt-avatar img{width:100%;height:100%;object-fit:cover;object-position:center 10%}
 .yt-channel-name{font-family:'Fraunces',serif;font-size:20px;font-weight:700;color:var(--white)}
-.yt-channel-handle{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--mid);margin-top:4px}
-.yt-channel-subs{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:var(--red);text-transform:uppercase;margin-top:6px}
+.yt-channel-handle{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:var(--mid);margin-top:4px}
+.yt-channel-subs{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:var(--red);text-transform:uppercase;margin-top:6px}
 .yt-video-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px}
 .yt-video{background:var(--card);border:1px solid var(--border);overflow:hidden;cursor:none;transition:border-color .3s}
-.yt-video:hover{border-color:rgba(215,25,32,.3)}
+.yt-video:hover{border-color:rgba(185,63,36,.3)}
 .yt-thumb{width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center}
 .t1{background:linear-gradient(135deg,#1a0f05,#3d2010)}
 .t2{background:linear-gradient(135deg,#05101a,#082d1a)}
 .t3{background:linear-gradient(135deg,#1a0508,#2d0810)}
 .t4{background:linear-gradient(135deg,#0d0d1a,#1a0828)}
-.yt-play{width:38px;height:38px;background:rgba(215,25,32,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .3s}
+.yt-play{width:38px;height:38px;background:rgba(185,63,36,.9);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .3s}
 .yt-play svg{margin-left:3px}
 .yt-video:hover .yt-play{transform:scale(1.15)}
 .yt-video-info{padding:12px 14px}
 .yt-video-title{font-family:'Fraunces',serif;font-size:12px;font-weight:600;color:var(--white);line-height:1.35;margin-bottom:5px}
-.yt-video-meta{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.08em;color:var(--mid);text-transform:uppercase}
-.yt-stat-row{display:flex;gap:28px;padding:24px;background:var(--card);border:1px solid var(--border);margin-bottom:28px}
+.yt-video-meta{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.03em;color:var(--mid);text-transform:uppercase}
+[hidden]{display:none!important}.yt-stat-row{display:flex;gap:28px;padding:24px;background:var(--card);border:1px solid var(--border);margin-bottom:28px}
 .yt-stat-n{font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:var(--white)}
-.yt-stat-l{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:var(--mid);text-transform:uppercase;margin-top:2px}
+.yt-stat-l{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:var(--mid);text-transform:uppercase;margin-top:2px}
 .yt-topics{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
-.yt-topic{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;color:var(--mid);border:1px solid var(--dim);padding:6px 14px;text-transform:uppercase}
+.yt-topic{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.05em;color:var(--mid);border:1px solid var(--dim);padding:6px 14px;text-transform:uppercase}
 
 /* BLOG */
 .blog-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:60px}
 .blog-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:3px}
 .article{background:var(--card);border:1px solid var(--border);overflow:hidden;cursor:none;transition:border-color .3s}
-.article:hover{border-color:rgba(215,25,32,.3)}
+.article:hover{border-color:rgba(185,63,36,.3)}
 .article-thumb{width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:52px}
 .article.featured .article-thumb{aspect-ratio:16/10}
 .ab1{background:linear-gradient(135deg,#1a0f05,#3d2010)}
@@ -159,56 +159,56 @@ nav.scrolled{padding:14px 56px}
 .article:hover .article-thumb img{transform:scale(1.06)}
 .article-body{padding:26px}
 .article.featured .article-body{padding:32px}
-.article-cat{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.2em;color:var(--red);text-transform:uppercase;margin-bottom:10px}
+.article-cat{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.08em;color:var(--red);text-transform:uppercase;margin-bottom:10px}
 .article-title{font-family:'Fraunces',serif;font-size:clamp(16px,2vw,21px);font-weight:700;color:var(--white);line-height:1.25;margin-bottom:10px}
 .article.featured .article-title{font-size:clamp(20px,2.5vw,26px)}
 .article-excerpt{font-size:13px;line-height:1.65;color:rgba(var(--c-rgb),.5)}
 .article-meta{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid var(--border)}
-.article-date{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--mid);text-transform:uppercase}
-.article-read{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--red);text-transform:uppercase;text-decoration:none;cursor:none}
+.article-date{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:var(--mid);text-transform:uppercase}
+.article-read{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:var(--red);text-transform:uppercase;text-decoration:none;cursor:none}
 .article-read:hover{text-decoration:underline}
 
 /* CONTACT */
 .contact-layout{display:grid;grid-template-columns:1fr 1.2fr;gap:80px;align-items:start;margin-top:72px}
 .contact-block{background:var(--card);border:1px solid var(--border);padding:22px 26px;display:flex;gap:14px;align-items:flex-start;cursor:none;transition:border-color .3s;margin-bottom:3px}
-.contact-block:hover{border-color:rgba(215,25,32,.3)}
-.contact-block-icon{width:34px;height:34px;background:rgba(215,25,32,.1);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px}
-.contact-block-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.2em;color:var(--red);text-transform:uppercase;margin-bottom:4px}
+.contact-block:hover{border-color:rgba(185,63,36,.3)}
+.contact-block-icon{width:34px;height:34px;background:rgba(185,63,36,.1);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:14px}
+.contact-block-label{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.08em;color:var(--red);text-transform:uppercase;margin-bottom:4px}
 .contact-block-value{font-size:14px;color:var(--white)}
 .socials-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:28px}
 .social-card{background:var(--card);border:1px solid var(--border);padding:18px 22px;cursor:none;transition:border-color .3s,background .3s;text-decoration:none;display:block}
-.social-card:hover{border-color:rgba(215,25,32,.3);background:var(--card-h)}
-.social-platform{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.2em;color:var(--mid);text-transform:uppercase;margin-bottom:6px}
+.social-card:hover{border-color:rgba(185,63,36,.3);background:var(--card-h)}
+.social-platform{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.08em;color:var(--mid);text-transform:uppercase;margin-bottom:6px}
 .social-handle{font-family:'Fraunces',serif;font-size:17px;font-weight:600;color:var(--white)}
-.social-followers{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--red);margin-top:4px}
+.social-followers{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:var(--red);margin-top:4px}
 .form-field{display:flex;flex-direction:column;gap:8px;margin-bottom:3px}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-bottom:0}
-.form-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.2em;color:var(--mid);text-transform:uppercase}
-.form-input,.form-textarea{background:var(--card);border:1px solid var(--border);color:var(--white);font-family:'Lora',serif;font-size:15px;padding:15px 18px;outline:none;resize:none;transition:border-color .25s;cursor:none;width:100%}
-.form-input:focus,.form-textarea:focus{border-color:rgba(215,25,32,.5)}
+.form-label{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.08em;color:var(--mid);text-transform:uppercase}
+.form-input,.form-textarea{background:var(--card);border:1px solid var(--border);color:var(--white);font-family:'Inter',sans-serif;font-size:15px;padding:15px 18px;outline:none;resize:none;transition:border-color .25s;cursor:none;width:100%}
+.form-input:focus,.form-textarea:focus{border-color:rgba(185,63,36,.5)}
 .form-input::placeholder,.form-textarea::placeholder{color:var(--dim)}
 .form-textarea{min-height:130px}
-.form-select{background:var(--card);border:1px solid var(--border);color:var(--white);font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;padding:15px 18px;outline:none;transition:border-color .25s;cursor:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23555' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;width:100%}
-.form-submit{background:var(--red);color:var(--white);border:none;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.25em;text-transform:uppercase;padding:18px;cursor:none;transition:background .25s;width:100%;margin-top:4px}
+.form-select{background:var(--card);border:1px solid var(--border);color:var(--white);font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;padding:15px 18px;outline:none;transition:border-color .25s;cursor:none;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23555' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;width:100%}
+.form-submit{background:var(--red);color:var(--white);border:none;font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.10em;text-transform:uppercase;padding:18px;cursor:none;transition:background .25s;width:100%;margin-top:4px}
 .form-submit:hover{background:var(--red2)}
-.form-note{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--mid);text-align:center;margin-top:10px}
+.form-note{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:var(--mid);text-align:center;margin-top:10px}
 
 /* FOOTER */
 footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify-content:space-between;align-items:center;background:var(--black)}
 .footer-logo{font-family:'Fraunces',serif;font-size:18px;font-weight:700;color:var(--white)}
 .footer-logo span{color:var(--red)}
 .footer-links{display:flex;gap:28px;list-style:none}
-.footer-links a{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:var(--mid);text-decoration:none;text-transform:uppercase;transition:color .25s}
+.footer-links a{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:var(--mid);text-decoration:none;text-transform:uppercase;transition:color .25s}
 .footer-links a:hover{color:var(--red)}
-.footer-copy{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.footer-copy{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:var(--dim);text-transform:uppercase}
 
 /* CARTE AMÉRIQUE DU NORD (HERO) */
 .hero-map{position:absolute;top:120px;right:110px;bottom:80px;width:min(40vw,620px);z-index:1;pointer-events:none;opacity:0;transition:opacity 1.6s ease}
 .hero-map.on{opacity:1}
 .hero-map svg{width:100%;height:100%;display:block;overflow:visible}
-.hm-label{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.22em;fill:rgba(245,243,238,.45);text-transform:uppercase}
-.hm-city{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.18em;fill:rgba(245,243,238,.75)}
-.hm-home{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.2em;fill:#F5F3EE}
+.hm-label{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.09em;fill:rgba(245,241,232,.45);text-transform:uppercase}
+.hm-city{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.07em;fill:rgba(245,241,232,.75)}
+.hm-home{font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.08em;fill:#F5F1E8}
 .hm-pulse{animation:hmPulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes hmPulse{0%{transform:scale(.4);opacity:.9}100%{transform:scale(3.2);opacity:0}}
 @media (max-width:1250px){.hero-map{width:46vw;right:70px}.hero-map.on{opacity:.45}}
@@ -247,11 +247,20 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
 @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 </style>
 <style>
-.nav-novalink{border:1px solid rgba(217,63,46,.5);padding:8px 14px;color:#D93F2E !important}
-.nav-novalink:hover{background:#D93F2E;color:#fff !important}
-.hero-novalink{display:none;margin-top:18px;font-size:13px;color:rgba(244,239,230,.6)}
-.hero-novalink a{color:#D93F2E;text-decoration:underline}
+.nav-novalink{border:1px solid rgba(185,63,36,.5);padding:8px 14px;color:#B93F24 !important}
+.nav-novalink:hover{background:#B93F24;color:#fff !important}
+.hero-novalink{display:none;margin-top:18px;font-size:13px;color:rgba(245,241,232,.6)}
+.hero-novalink a{color:#B93F24;text-decoration:underline}
 @media (max-width:768px){.hero-novalink{display:block}}
+</style>
+<style>
+.nav-links a.nav-aca{color:#F5F1E8;font-weight:600}
+.nav-aca-tel{display:none}
+.nav-links li{margin-bottom:0}
+.nav-links a,nav .nav-logo,nav .nav-cta{white-space:nowrap}
+@media (max-width:1240px){.nav-links{gap:16px}.nav-links a{letter-spacing:0;font-size:11px}}
+@media (max-width:1100px) and (min-width:861px){.nav-links a[href*="youtube"],.nav-links a[href*="contact"]{display:none}nav{padding-left:28px;padding-right:28px}}
+@media (max-width:860px){nav .nav-cta{padding:9px 10px;letter-spacing:0}nav .nav-logo{font-size:18px}.nav-aca-tel{display:inline-block;margin-left:auto;margin-right:12px;font-family:'Inter',sans-serif;font-size:13px;font-weight:600;color:#F5F1E8;text-decoration:none;white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -262,12 +271,14 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
 <nav id="nav">
   <a href="#home" class="nav-logo">SOUF <span>DNA</span></a>
   <ul class="nav-links">
+    <li><a href="/pack" class="nav-aca">DNA Academy</a></li>
     <li><a href="#youtube">YouTube</a></li>
     <li><a href="#blog">Blog</a></li>
     <li><a href="/bons-plans.html">Bons Plans</a></li>
     <li><a href="#contact">Contact</a></li>
-    <li><a href="/checklist" style="color:#F5F3EE">Checklist gratuite</a></li>
+    <li><a href="/checklist" style="color:#F5F1E8">Checklist gratuite</a></li>
   <li><a href="https://www.novalinkcanada.com/?utm_source=soufdna" target="_blank" rel="noopener" class="nav-novalink">Accompagnement &rarr;</a></li></ul>
+  <a href="/pack" class="nav-aca-tel">DNA Academy</a>
   <a href="#contact" class="nav-cta">Collaborer</a>
 </nav>
 
@@ -287,7 +298,7 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
     <p class="hero-desc">Je suis Soufiane, il y'a 5 ans j'ai d&eacute;barqu&eacute; au Canada avec deux valises en PVT. On est en 2026, je suis devenu r&eacute;sident permanent et je serai bient&ocirc;t citoyen canadien&nbsp;! Ici, je partage mon aventure canadienne et j'accompagne les francophones qui veulent s'installer au Canada sans refaire mes erreurs&nbsp;!</p>
     <p class="hero-novalink">Tu veux être accompagné ? <a href="https://www.novalinkcanada.com/?utm_source=soufdna" target="_blank" rel="noopener">Découvre Novalink &rarr;</a></p>
     <div class="hero-actions">
-      
+      <a href="https://www.novalinkcanada.com/academy" class="btn btn-red">Essayer DNA Academy gratuitement</a>
       <a href="#story" class="btn btn-outline">Mon histoire &darr;</a>
     </div>
   </div>
@@ -305,14 +316,14 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
     <span class="ticker-item">Vancouver Life <b>&#10022;</b></span>
     <span class="ticker-item">@souf_dna <b>&#10022;</b></span>
     <span class="ticker-item">Francophone Network <b>&#10022;</b></span>
-    <span class="ticker-item">Canada Action Pack <b>&#10022;</b></span>
+    <span class="ticker-item">DNA Academy <b>&#10022;</b></span>
     <span class="ticker-item">Recrutement Canada <b>&#10022;</b></span>
     <span class="ticker-item">SOUF DNA CORP <b>&#10022;</b></span>
     <span class="ticker-item">Immigration Canada <b>&#10022;</b></span>
     <span class="ticker-item">Vancouver Life <b>&#10022;</b></span>
     <span class="ticker-item">@souf_dna <b>&#10022;</b></span>
     <span class="ticker-item">Francophone Network <b>&#10022;</b></span>
-    <span class="ticker-item">Canada Action Pack <b>&#10022;</b></span>
+    <span class="ticker-item">DNA Academy <b>&#10022;</b></span>
     <span class="ticker-item">Recrutement Canada <b>&#10022;</b></span>
     <span class="ticker-item">SOUF DNA CORP <b>&#10022;</b></span>
   </div>
@@ -328,23 +339,23 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
     <!-- Timeline -->
     <div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:32px">
       <div style="flex:1;min-width:180px;padding:20px 24px;background:var(--black2);border:1px solid var(--border)">
-        <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:#D71920;margin-bottom:8px">2021</div>
-        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:rgba(var(--c-rgb),.4);text-transform:uppercase;margin-bottom:6px">Arriv&eacute;e</div>
+        <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:#B93F24;margin-bottom:8px">2021</div>
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:rgba(var(--c-rgb),.4);text-transform:uppercase;margin-bottom:6px">Arriv&eacute;e</div>
         <div style="font-size:14px;color:rgba(var(--c-rgb),.7);line-height:1.5">Permis Vacances Travail &agrave; Vancouver</div>
       </div>
       <div style="flex:1;min-width:180px;padding:20px 24px;background:var(--black2);border:1px solid var(--border)">
-        <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:#D71920;margin-bottom:8px">2023</div>
-        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:rgba(var(--c-rgb),.4);text-transform:uppercase;margin-bottom:6px">Immigration</div>
+        <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:#B93F24;margin-bottom:8px">2023</div>
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:rgba(var(--c-rgb),.4);text-transform:uppercase;margin-bottom:6px">Immigration</div>
         <div style="font-size:14px;color:rgba(var(--c-rgb),.7);line-height:1.5">Mobilit&eacute; Francophone — Permis ferm&eacute; pour rester au Canada</div>
       </div>
       <div style="flex:1;min-width:180px;padding:20px 24px;background:var(--black2);border:1px solid var(--border)">
-        <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:#D71920;margin-bottom:8px">2024</div>
-        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:rgba(var(--c-rgb),.4);text-transform:uppercase;margin-bottom:6px">Statut</div>
+        <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:#B93F24;margin-bottom:8px">2024</div>
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:rgba(var(--c-rgb),.4);text-transform:uppercase;margin-bottom:6px">Statut</div>
         <div style="font-size:14px;color:rgba(var(--c-rgb),.7);line-height:1.5">R&eacute;sident Permanent au Canada</div>
       </div>
-      <div style="flex:1;min-width:180px;padding:20px 24px;background:var(--black2);border:1px solid rgba(215,25,32,.3)">
-        <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:#D71920;margin-bottom:8px">2026</div>
-        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.15em;color:rgba(var(--c-rgb),.4);text-transform:uppercase;margin-bottom:6px">En cours</div>
+      <div style="flex:1;min-width:180px;padding:20px 24px;background:var(--black2);border:1px solid rgba(185,63,36,.3)">
+        <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:700;color:#B93F24;margin-bottom:8px">2026</div>
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.06em;color:rgba(var(--c-rgb),.4);text-transform:uppercase;margin-bottom:6px">En cours</div>
         <div style="font-size:14px;color:rgba(var(--c-rgb),.7);line-height:1.5">Demande de citoyennet&eacute; Canadienne</div>
       </div>
     </div>
@@ -359,37 +370,70 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
 
 
 
-<!-- CHECKLIST + PACK -->
+<!-- DNA ACADEMY + CHECKLIST -->
+<style>
+/* Appareils : vraies captures de DNA Academy, cadres en CSS */
+.mac{position:relative;width:100%}
+.mac .ecran{background:#0A0D10;border-radius:1.6% 1.6% 0 0/2.4% 2.4% 0 0;padding:1.5% 1.4% 1.9%;box-shadow:0 0 0 1px rgba(255,255,255,.13) inset}
+.mac img{display:block;width:100%;height:auto;aspect-ratio:1440/900}
+.mac .socle{height:clamp(8px,1.5vw,17px);margin:0 -5.5%;background:linear-gradient(#C9C8C4,#8E8D89);border-radius:0 0 14px 14px/0 0 100% 100%;position:relative}
+.mac .socle::after{content:'';position:absolute;left:43%;right:43%;top:0;height:42%;background:#77766F;border-radius:0 0 6px 6px}
+.tel{position:relative;background:#0A0D10;border-radius:13.5%/6.4%;padding:3%;box-shadow:0 0 0 1.5px #55534E,0 24px 50px -18px rgba(0,0,0,.55)}
+.tel .vitre{background:#0A0D10;border-radius:11%/5.2%;overflow:hidden;padding-top:10.5%;position:relative}
+.tel .vitre::before{content:'';position:absolute;top:1.3%;left:35%;right:35%;height:3%;background:#000;border-radius:99px;box-shadow:0 0 0 1px rgba(255,255,255,.09)}
+.tel img{display:block;width:100%;height:auto;aspect-ratio:390/844}
+
+.aca-tete{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:end}
+.aca-tete p{font-size:17px;line-height:1.7;color:rgba(var(--c-rgb),.75)}
+.aca-duo{position:relative;max-width:1000px;margin:64px auto 0;padding:0 9% 0 2%}
+.aca-duo .tel{position:absolute;right:0;bottom:-5%;width:21%;padding:.62%}
+#guide .guide-layout{margin-top:110px}
+#guide .tier-tagline{font-size:16px;font-style:normal;color:var(--white)}
+#guide .tier-feat{font-size:15px;line-height:1.55;color:rgba(var(--c-rgb),.75)}
+#guide .tier-cta{font-size:13px;letter-spacing:.02em;text-transform:none;font-weight:600;padding:13px 22px}
+#guide .tier-plus{display:inline-block;margin:16px 0 0 18px;font-size:14px;font-weight:600;color:var(--white)}
+.hero-actions .btn-red{font-size:13px;letter-spacing:.02em;text-transform:none;font-weight:600;padding:16px 26px}
+@media (max-width:860px){.aca-tete{grid-template-columns:1fr;gap:24px}.aca-duo{margin-top:44px;padding:0 6% 0 3%}.aca-duo .tel{width:27%;right:-1%;bottom:-9%;padding:.8%}#guide .guide-layout{margin-top:72px}#guide .tier-plus{margin-left:0;display:block}}
+</style>
 <section id="guide" class="section light">
-  <div class="s-label rev">01 - Passer &agrave; l'action</div>
-  <h2 class="s-title rev">Pr&eacute;pare ton d&eacute;part<br><em>avec m&eacute;thode</em></h2>
+  <div class="s-label rev">01 - DNA Academy</div>
+  <div class="aca-tete rev">
+    <h2 class="s-title">Pr&eacute;pare ton d&eacute;part<br><em>avec m&eacute;thode</em></h2>
+    <p>DNA Academy est l'espace en ligne que j'ai construit pour pr&eacute;parer un d&eacute;part au Canada&nbsp;: ton parcours, ton CV canadien, tes candidatures, ton budget et ton logement, adapt&eacute;s &agrave; tes r&eacute;ponses. Tu commences gratuitement.</p>
+  </div>
+  <div class="aca-duo rev">
+    <div class="mac"><div class="ecran"><img src="/img/academy/mac-tableau.webp" width="1800" height="1125" loading="lazy" alt="Tableau de bord de DNA Academy : compte &agrave; rebours, prochaine action et progression"></div><div class="socle"></div></div>
+    <div class="tel"><div class="vitre"><img src="/img/academy/tel-carriere-suivi.webp" width="780" height="1688" loading="lazy" alt="Suivi des candidatures dans DNA Academy sur iPhone"></div></div>
+  </div>
+
   <div class="guide-layout">
     <div class="rev-l">
       <p class="guide-intro">&laquo;&nbsp;Quand je suis arriv&eacute; au Canada en 2021, j'aurais aim&eacute; avoir une simple checklist qui me dise&nbsp;: fais &ccedil;a, puis &ccedil;a, puis &ccedil;a. Alors je l'ai cr&eacute;&eacute;e. Et derri&egrave;re chaque case &agrave; cocher, j'ai construit l'outil qui permet de le faire vraiment.&nbsp;&raquo;</p>
-      <p class="s-desc" style="margin-top:0">Deux fa&ccedil;ons d'avancer&nbsp;: la checklist gratuite pour savoir quoi faire, et le Canada Action Pack pour le faire, avec des outils qui calculent et des mod&egrave;les pr&ecirc;ts &agrave; remplir.</p>
+      <p class="s-desc" style="margin-top:0">Deux fa&ccedil;ons d'avancer&nbsp;: la checklist gratuite pour savoir quoi faire, et DNA Academy pour le faire, &eacute;tape par &eacute;tape.</p>
       <p class="s-desc" style="font-size:13px;margin-top:28px">Outils de pr&eacute;paration &mdash; pas un conseil en immigration. Pour ton admissibilit&eacute; et ton statut, les sources officielles du gouvernement du Canada font foi.</p>
     </div>
     <div class="guide-tiers rev-r">
+      <div class="tier" style="border-color:rgba(185,63,36,.45)">
+        <div class="tier-head"><span class="tier-name">DNA Academy</span><span class="tier-price">79&nbsp;&euro;</span></div>
+        <div class="tier-tagline">Gratuit pour d&eacute;couvrir, 79&nbsp;&euro; en un seul paiement pour tout d&eacute;bloquer.</div>
+        <div class="tier-features">
+          <div class="tier-feat">Parcours personnalis&eacute; de 89 actions, avant et apr&egrave;s l'arriv&eacute;e</div>
+          <div class="tier-feat">CV canadien FR et EN avec export PDF, LinkedIn, candidatures et messages</div>
+          <div class="tier-feat">Budget, comparaison des villes et des logements</div>
+          <div class="tier-feat">Le guide Vivre au Canada, 69 pages</div>
+          <div class="tier-feat">Acc&egrave;s sans limite de dur&eacute;e, remboursement sous 14 jours</div>
+        </div>
+        <a href="https://www.novalinkcanada.com/academy" class="tier-cta">Commencer gratuitement</a><a href="/pack" class="tier-plus">Voir tous les outils</a>
+      </div>
       <div class="tier">
-        <div class="tier-head"><span class="tier-name">Gratuit</span><span class="tier-price">0&nbsp;&euro;</span></div>
-        <div class="tier-tagline">La Checklist Canada 2026 &mdash; savoir quoi faire, et dans quel ordre.</div>
+        <div class="tier-head"><span class="tier-name">Checklist Canada 2026</span><span class="tier-price">0&nbsp;&euro;</span></div>
+        <div class="tier-tagline">Savoir quoi faire, et dans quel ordre.</div>
         <div class="tier-features">
           <div class="tier-feat">27 actions &agrave; cocher, en six &eacute;tapes</div>
           <div class="tier-feat">De la d&eacute;cision aux trente premiers jours</div>
           <div class="tier-feat">PDF de 10 pages, re&ccedil;u par email dans la minute</div>
         </div>
-        <a href="/checklist" class="tier-cta">Recevoir la checklist &rarr;</a>
-      </div>
-      <div class="tier" style="border-color:rgba(215,25,32,.35)">
-        <div class="tier-head"><span class="tier-name">Canada Action Pack</span><span class="tier-price">79&nbsp;&euro;</span></div>
-        <div class="tier-tagline">Dix ressources pour passer de la liste &agrave; l'action.</div>
-        <div class="tier-features">
-          <div class="tier-feat">Calculateur budget et tracker de candidatures</div>
-          <div class="tier-feat">Mod&egrave;les de CV canadien FR et EN, kit LinkedIn, messages pr&ecirc;ts &agrave; envoyer</div>
-          <div class="tier-feat">Kit logement, plan de d&eacute;part 90 jours, premi&egrave;re semaine, plan 30 jours</div>
-          <div class="tier-feat"><strong>Bonus&nbsp;:</strong> le guide Vivre au Canada (69 pages) et 1h d'appel offerte</div>
-        </div>
-        <a href="/pack" class="tier-cta">D&eacute;couvrir le pack &rarr;</a>
+        <a href="/checklist" class="tier-cta">Recevoir la checklist</a>
       </div>
     </div>
   </div>
@@ -403,7 +447,7 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
     <div class="rev-l">
 
       <!-- Video YouTube embed -->
-      <div style="position:relative;width:100%;aspect-ratio:16/9;margin-bottom:24px;overflow:hidden;border:1px solid rgba(215,25,32,.2)">
+      <div style="position:relative;width:100%;aspect-ratio:16/9;margin-bottom:24px;overflow:hidden;border:1px solid rgba(185,63,36,.2)">
         <iframe src="https://www.youtube-nocookie.com/embed/yPm9QuFxfQ0?rel=0&modestbranding=1&color=white"
           style="position:absolute;top:0;left:0;width:100%;height:100%;border:none"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -411,15 +455,16 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
       </div>
 
       <!-- Dernière vidéo automatique -->
-      <div id="latest-video-wrap" style="margin-bottom:24px">
-        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.25em;color:#D71920;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:10px">
-          <span style="width:6px;height:6px;border-radius:50%;background:#D71920;animation:pulse 2s infinite;display:inline-block"></span>
+      <div id="latest-video-wrap" data-derniere-video hidden style="margin-bottom:24px">
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.10em;color:#B93F24;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:10px">
+          <span style="width:6px;height:6px;border-radius:50%;background:#B93F24;animation:pulse 2s infinite;display:inline-block"></span>
           Dernière vidéo
         </div>
-        <div id="latest-video-card" style="border:1px solid rgba(215,25,32,.2);overflow:hidden;background:var(--card)">
-          <div style="padding:40px;text-align:center;font-family:'DM Mono',monospace;font-size:9px;color:var(--mid);letter-spacing:.1em">
-            Chargement...
-          </div>
+        <div id="latest-video-card" style="border:1px solid rgba(185,63,36,.2);overflow:hidden;background:var(--card)">
+          <a href="https://www.youtube.com/@Souf_dna" target="_blank" rel="noopener" style="display:block;text-decoration:none">
+            <div style="position:relative;aspect-ratio:16/9;overflow:hidden"><img alt="" style="width:100%;height:100%;object-fit:cover;display:block"><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;background:#B93F24;border-radius:50%;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></div></div>
+            <div style="padding:16px 20px"><div data-titre style="font-family:'Fraunces',serif;font-size:15px;font-weight:600;color:#F5F1E8;line-height:1.35;margin-bottom:6px"></div><div data-date style="font-family:'Inter',sans-serif;font-weight:500;font-size:12px;color:var(--mid)"></div></div>
+          </a>
         </div>
       </div>
       <div class="yt-channel-card">
@@ -434,7 +479,7 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
         <a href="https://youtu.be/IOsI8pWjlto" target="_blank" class="yt-video" style="text-decoration:none;display:block">
           <div class="yt-thumb" style="position:relative">
             <img src="https://img.youtube.com/vi/IOsI8pWjlto/mqdefault.jpg" style="width:100%;height:100%;object-fit:cover;display:block"/>
-            <div style="position:absolute;inset:0;background:rgba(16,24,32,0.3)"></div>
+            <div style="position:absolute;inset:0;background:rgba(17,22,28,0.3)"></div>
             <div class="yt-play" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)"><svg width="12" height="14" viewBox="0 0 12 14" fill="white"><path d="M0 0l12 7L0 14V0z"/></svg></div>
           </div>
           <div class="yt-video-info">
@@ -445,7 +490,7 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
         <a href="https://www.youtube.com/watch?v=S9tTVOip1qM" target="_blank" class="yt-video" style="text-decoration:none;display:block">
           <div class="yt-thumb" style="position:relative">
             <img src="https://img.youtube.com/vi/S9tTVOip1qM/mqdefault.jpg" style="width:100%;height:100%;object-fit:cover;display:block"/>
-            <div style="position:absolute;inset:0;background:rgba(16,24,32,0.3)"></div>
+            <div style="position:absolute;inset:0;background:rgba(17,22,28,0.3)"></div>
             <div class="yt-play" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)"><svg width="12" height="14" viewBox="0 0 12 14" fill="white"><path d="M0 0l12 7L0 14V0z"/></svg></div>
           </div>
           <div class="yt-video-info">
@@ -456,7 +501,7 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
         <a href="https://www.youtube.com/watch?v=K9PGEHOwkdw" target="_blank" class="yt-video" style="text-decoration:none;display:block">
           <div class="yt-thumb" style="position:relative">
             <img src="https://img.youtube.com/vi/K9PGEHOwkdw/mqdefault.jpg" style="width:100%;height:100%;object-fit:cover;display:block"/>
-            <div style="position:absolute;inset:0;background:rgba(16,24,32,0.3)"></div>
+            <div style="position:absolute;inset:0;background:rgba(17,22,28,0.3)"></div>
             <div class="yt-play" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)"><svg width="12" height="14" viewBox="0 0 12 14" fill="white"><path d="M0 0l12 7L0 14V0z"/></svg></div>
           </div>
           <div class="yt-video-info">
@@ -467,7 +512,7 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
         <a href="https://www.youtube.com/watch?v=deDeIG0bxsU" target="_blank" class="yt-video" style="text-decoration:none;display:block">
           <div class="yt-thumb" style="position:relative">
             <img src="https://img.youtube.com/vi/deDeIG0bxsU/mqdefault.jpg" style="width:100%;height:100%;object-fit:cover;display:block"/>
-            <div style="position:absolute;inset:0;background:rgba(16,24,32,0.3)"></div>
+            <div style="position:absolute;inset:0;background:rgba(17,22,28,0.3)"></div>
             <div class="yt-play" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)"><svg width="12" height="14" viewBox="0 0 12 14" fill="white"><path d="M0 0l12 7L0 14V0z"/></svg></div>
           </div>
           <div class="yt-video-info">
@@ -478,10 +523,10 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
       </div>
     </div>
     <div class="rev-r">
-      <div class="yt-stat-row">
-        <div class="yt-stat"><div class="yt-stat-n">7 920</div><div class="yt-stat-l">YouTube</div></div>
-        <div class="yt-stat"><div class="yt-stat-n">20&nbsp;k</div><div class="yt-stat-l">Instagram</div></div>
-        <div class="yt-stat"><div class="yt-stat-n">37,2&nbsp;k</div><div class="yt-stat-l">TikTok</div></div>
+      <div class="yt-stat-row" data-stat-bloc hidden>
+        <div class="yt-stat"><div class="yt-stat-n" data-stat="youtube" data-format="court"></div><div class="yt-stat-l">YouTube</div></div>
+        <div class="yt-stat"><div class="yt-stat-n" data-stat="instagram" data-format="court"></div><div class="yt-stat-l">Instagram</div></div>
+        <div class="yt-stat"><div class="yt-stat-n" data-stat="tiktok" data-format="court"></div><div class="yt-stat-l">TikTok</div></div>
       </div>
       <p class="s-desc" style="max-width:100%;margin:0 0 28px">Je documente la vraie vie au Canada - sans filtre. Immigration, entrepreneuriat, gal&egrave;res et victoires. Un contenu pens&eacute; pour les francophones qui veulent passer &agrave; l'action.</p>
       <div class="yt-topics">
@@ -552,10 +597,10 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
         <div class="article-title">Credit score au Canada : tout ce que personne ne t'explique vraiment</div>
         <div class="article-excerpt">Quand je suis arriv&eacute; au Canada, j'avais z&eacute;ro. Pas un mauvais score - z&eacute;ro. Inexistant. Et la r&eacute;alit&eacute; c'est que sans credit score, tu ne peux pas louer un appart, pas obtenir une carte de cr&eacute;dit, pas acheter une voiture &agrave; cr&eacute;dit. C'est le cercle vicieux de l'immigrant.</div>
         <div class="article-meta" style="display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid var(--border)">
-          <span style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--mid);text-transform:uppercase">Avr 2026</span>
+          <span style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:var(--mid);text-transform:uppercase">Avr 2026</span>
           <div style="display:flex;gap:10px;align-items:center">
-            <a href="https://youtu.be/IOsI8pWjlto" target="_blank" style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:#D71920;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:5px;cursor:none">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="#D71920"><path d="M8 5v14l11-7z"/></svg>
+            <a href="https://youtu.be/IOsI8pWjlto" target="_blank" style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:#B93F24;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:5px;cursor:none">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="#B93F24"><path d="M8 5v14l11-7z"/></svg>
               Voir la vid&eacute;o
             </a>
             <a href="/blog/credit-score-canada.html" class="article-read">Lire &rarr;</a>
@@ -575,7 +620,7 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
         <div class="article-title">Montr&eacute;al, Toronto, Calgary ou Vancouver ? Je te dis vraiment o&ugrave; aller.</div>
         <div class="article-excerpt">La r&eacute;alit&eacute; c'est que chaque ville a un profil bien pr&eacute;cis. Et selon ton projet, ton budget et ton caract&egrave;re, tu n'as pas du tout la m&ecirc;me r&eacute;ponse. Je te d&eacute;taille tout.</div>
         <div class="article-meta" style="display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px solid var(--border)">
-          <span style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--mid);text-transform:uppercase">Avr 2026</span>
+          <span style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.04em;color:var(--mid);text-transform:uppercase">Avr 2026</span>
           <a href="/blog/quelle-ville-choisir-canada.html" class="article-read">Lire &rarr;</a>
         </div>
       </div>
@@ -584,7 +629,7 @@ footer{border-top:1px solid var(--border);padding:36px 56px;display:flex;justify
   </div>
 
   <!-- Article complet 1 (modal style expand) -->
-  <div id="article-modal" style="display:none;position:fixed;inset:0;background:rgba(16,24,32,.97);z-index:1000;overflow-y:auto;padding:80px 56px">
+  <div id="article-modal" style="display:none;position:fixed;inset:0;background:rgba(17,22,28,.97);z-index:1000;overflow-y:auto;padding:80px 56px">
     <button onclick="document.getElementById('article-modal').style.display='none'" style="position:fixed;top:24px;right:32px;background:transparent;border:1px solid rgba(var(--l-rgb),.15);color:var(--white);width:40px;height:40px;font-size:20px;cursor:none;display:flex;align-items:center;justify-content:center">&times;</button>
     <div style="max-width:720px;margin:0 auto" id="article-content"></div>
   </div>
@@ -692,14 +737,14 @@ articles[4] = {
 
     <p>J'ai d&eacute;taill&eacute; tout &ccedil;a en vid&eacute;o - avec des exemples concrets et les outils que j'utilise pour suivre mon score gratuitement.</p>
 
-    <div style="margin:28px 0;padding:20px;background:rgba(215,25,32,.06);border-left:2px solid #D71920">
-      <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.2em;color:#D71920;text-transform:uppercase;margin-bottom:10px">La vid&eacute;o compl&egrave;te</div>
+    <div style="margin:28px 0;padding:20px;background:rgba(185,63,36,.06);border-left:2px solid #B93F24">
+      <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.03em;color:#B93F24;text-transform:uppercase;margin-bottom:10px">La vid&eacute;o compl&egrave;te</div>
       <a href="https://youtu.be/IOsI8pWjlto" target="_blank" style="display:flex;align-items:center;gap:12px;text-decoration:none">
         <img src="https://img.youtube.com/vi/IOsI8pWjlto/mqdefault.jpg" style="width:120px;border-radius:2px;flex-shrink:0"/>
         <div>
-          <div style="font-family:'Fraunces',serif;font-size:15px;color:#FAFAF8;margin-bottom:6px">La v&eacute;rit&eacute; cach&eacute;e du syst&egrave;me bancaire canadien</div>
-          <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:#D71920;display:flex;align-items:center;gap:6px">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="#D71920"><path d="M8 5v14l11-7z"/></svg>
+          <div style="font-family:'Fraunces',serif;font-size:15px;color:#F5F1E8;margin-bottom:6px">La v&eacute;rit&eacute; cach&eacute;e du syst&egrave;me bancaire canadien</div>
+          <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;letter-spacing:.02em;color:#B93F24;display:flex;align-items:center;gap:6px">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="#B93F24"><path d="M8 5v14l11-7z"/></svg>
             Regarder sur YouTube
           </div>
         </div>
@@ -751,24 +796,24 @@ articles[5] = {
 
     <h3>Mon verdict final</h3>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0">
-      <div style="padding:14px;background:rgba(215,25,32,.06);border-left:2px solid #D71920">
-        <div style="font-family:'DM Mono',monospace;font-size:9px;color:#D71920;text-transform:uppercase;margin-bottom:6px">Budget serr&eacute;</div>
-        <div style="font-size:13px;color:rgba(244,239,230,.8)">&#x2192; <strong>Montr&eacute;al</strong></div>
+      <div style="padding:14px;background:rgba(185,63,36,.06);border-left:2px solid #B93F24">
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:#B93F24;text-transform:uppercase;margin-bottom:6px">Budget serr&eacute;</div>
+        <div style="font-size:13px;color:rgba(245,241,232,.8)">&#x2192; <strong>Montr&eacute;al</strong></div>
       </div>
-      <div style="padding:14px;background:rgba(215,25,32,.06);border-left:2px solid #D71920">
-        <div style="font-family:'DM Mono',monospace;font-size:9px;color:#D71920;text-transform:uppercase;margin-bottom:6px">Carri&egrave;re ambitieuse</div>
-        <div style="font-size:13px;color:rgba(244,239,230,.8)">&#x2192; <strong>Toronto</strong></div>
+      <div style="padding:14px;background:rgba(185,63,36,.06);border-left:2px solid #B93F24">
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:#B93F24;text-transform:uppercase;margin-bottom:6px">Carri&egrave;re ambitieuse</div>
+        <div style="font-size:13px;color:rgba(245,241,232,.8)">&#x2192; <strong>Toronto</strong></div>
       </div>
-      <div style="padding:14px;background:rgba(215,25,32,.06);border-left:2px solid #D71920">
-        <div style="font-family:'DM Mono',monospace;font-size:9px;color:#D71920;text-transform:uppercase;margin-bottom:6px">Nature &amp; qualit&eacute; de vie</div>
-        <div style="font-size:13px;color:rgba(244,239,230,.8)">&#x2192; <strong>Vancouver</strong></div>
+      <div style="padding:14px;background:rgba(185,63,36,.06);border-left:2px solid #B93F24">
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:#B93F24;text-transform:uppercase;margin-bottom:6px">Nature &amp; qualit&eacute; de vie</div>
+        <div style="font-size:13px;color:rgba(245,241,232,.8)">&#x2192; <strong>Vancouver</strong></div>
       </div>
-      <div style="padding:14px;background:rgba(215,25,32,.06);border-left:2px solid #D71920">
-        <div style="font-family:'DM Mono',monospace;font-size:9px;color:#D71920;text-transform:uppercase;margin-bottom:6px">Maximiser l'&eacute;pargne</div>
-        <div style="font-size:13px;color:rgba(244,239,230,.8)">&#x2192; <strong>Calgary</strong></div>
+      <div style="padding:14px;background:rgba(185,63,36,.06);border-left:2px solid #B93F24">
+        <div style="font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:#B93F24;text-transform:uppercase;margin-bottom:6px">Maximiser l'&eacute;pargne</div>
+        <div style="font-size:13px;color:rgba(245,241,232,.8)">&#x2192; <strong>Calgary</strong></div>
       </div>
     </div>
-    <p>Et si tu veux qu'on en parle ensemble, <a href="https://www.novalinkcanada.com" target="_blank" style="color:#D71920;text-decoration:underline">fais le test d'orientation gratuit</a> : si ton profil est retenu, je reviens vers toi par e-mail sous 48&nbsp;h et on d&eacute;finit ensemble la ville qui te correspond.</p>
+    <p>Et si tu veux qu'on en parle ensemble, <a href="https://www.novalinkcanada.com" target="_blank" style="color:#B93F24;text-decoration:underline">fais le test d'orientation gratuit</a> : si ton profil est retenu, je reviens vers toi par e-mail sous 48&nbsp;h et on d&eacute;finit ensemble la ville qui te correspond.</p>
   `
 };
 
@@ -794,9 +839,9 @@ articles[5] = {
       <div class="contact-block"><div class="contact-block-icon">&#9993;</div><div><div class="contact-block-label">Email</div><div class="contact-block-value">contact@soufdna.com</div></div></div>
       <div class="contact-block"><div class="contact-block-icon">&#129309;</div><div><div class="contact-block-label">Entit&eacute;s</div><div class="contact-block-value">SOUF DNA CORP</div></div></div>
       <div class="socials-grid">
-        <a class="social-card" href="https://www.instagram.com/souf_dna/" target="_blank"><div class="social-platform">Instagram</div><div class="social-handle">@souf_dna</div><div class="social-followers">20&nbsp;k abonn&eacute;s</div></a>
-        <a class="social-card" href="https://www.youtube.com/@Souf_dna" target="_blank"><div class="social-platform">YouTube</div><div class="social-handle">@Souf_dna</div><div class="social-followers">7 920 abonn&eacute;s</div></a>
-        <a class="social-card" href="https://www.tiktok.com/@souf_dna" target="_blank"><div class="social-platform">TikTok</div><div class="social-handle">@souf_dna</div><div class="social-followers">37,2&nbsp;k abonn&eacute;s</div></a>
+        <a class="social-card" href="https://www.instagram.com/souf_dna/" target="_blank"><div class="social-platform">Instagram</div><div class="social-handle">@souf_dna</div><div class="social-followers" data-stat-bloc hidden><span data-stat="instagram" data-format="court"></span> abonn&eacute;s</div></a>
+        <a class="social-card" href="https://www.youtube.com/@Souf_dna" target="_blank"><div class="social-platform">YouTube</div><div class="social-handle">@Souf_dna</div><div class="social-followers" data-stat-bloc hidden><span data-stat="youtube" data-format="court"></span> abonn&eacute;s</div></a>
+        <a class="social-card" href="https://www.tiktok.com/@souf_dna" target="_blank"><div class="social-platform">TikTok</div><div class="social-handle">@souf_dna</div><div class="social-followers" data-stat-bloc hidden><span data-stat="tiktok" data-format="court"></span> abonn&eacute;s</div></a>
       </div>
     </div>
     <div class="rev-r">
@@ -812,7 +857,7 @@ articles[5] = {
           <select class="form-select" name="sujet">
             <option value="">Choisir un sujet&hellip;</option>
             <option>Collaboration / Partenariat marque</option>
-            <option>Canada Action Pack - Question</option>
+            <option>DNA Academy - Question</option>
             <option>Prise de contact generale</option>
           </select>
         </div>
@@ -883,11 +928,11 @@ window.addEventListener("DOMContentLoaded", function() {
           var ll = proj.invert([x, y]);
           if (!ll || ll[1] < 8) continue;
           if (canada && d3.geoContains(canada, ll)) {
-            dots.append("circle").attr("cx", x).attr("cy", y).attr("r", step * 0.22).attr("fill", "rgba(245,243,238,.82)");
+            dots.append("circle").attr("cx", x).attr("cy", y).attr("r", step * 0.22).attr("fill", "rgba(245,241,232,.82)");
           } else {
             for (var i = 0; i < land.length; i++) {
               if (land[i] !== canada && d3.geoContains(land[i], ll)) {
-                dots.append("circle").attr("cx", x).attr("cy", y).attr("r", step * 0.18).attr("fill", "rgba(245,243,238,.16)");
+                dots.append("circle").attr("cx", x).attr("cy", y).attr("r", step * 0.18).attr("fill", "rgba(245,241,232,.16)");
                 break;
               }
             }
@@ -900,23 +945,23 @@ window.addEventListener("DOMContentLoaded", function() {
       var route = {type:"LineString", coordinates:d3.range(0, 1.0001, 0.01).map(d3.geoInterpolate([2.35, 48.86], yvr))};
       var path = d3.geoPath(proj);
       svg.append("path").datum(route).attr("d", path).attr("fill", "none")
-        .attr("stroke", "rgba(215,25,32,.45)").attr("stroke-width", 1).attr("stroke-dasharray", "3 5");
+        .attr("stroke", "rgba(185,63,36,.45)").attr("stroke-width", 1).attr("stroke-dasharray", "3 5");
 
       // Villes
       [["MONTRÉAL", [-73.57, 45.50]], ["TORONTO", [-79.38, 43.65]], ["CALGARY", [-114.07, 51.05]]].forEach(function(c) {
         var p = proj(c[1]); if (!p) return;
-        svg.append("circle").attr("cx", p[0]).attr("cy", p[1]).attr("r", 2.6).attr("fill", "#F5F3EE");
+        svg.append("circle").attr("cx", p[0]).attr("cy", p[1]).attr("r", 2.6).attr("fill", "#F5F1E8");
         svg.append("text").attr("class", "hm-city").attr("x", p[0] + 8).attr("y", p[1] + 3).text(c[0]);
       });
 
       // Vancouver
       var v = proj(yvr);
       if (v) {
-        svg.append("circle").attr("class", "hm-pulse").attr("cx", v[0]).attr("cy", v[1]).attr("r", 7).attr("fill", "rgba(215,25,32,.45)");
-        svg.append("circle").attr("cx", v[0]).attr("cy", v[1]).attr("r", 5).attr("fill", "#D71920");
+        svg.append("circle").attr("class", "hm-pulse").attr("cx", v[0]).attr("cy", v[1]).attr("r", 7).attr("fill", "rgba(185,63,36,.45)");
+        svg.append("circle").attr("cx", v[0]).attr("cy", v[1]).attr("r", 5).attr("fill", "#B93F24");
         svg.append("circle").attr("cx", v[0]).attr("cy", v[1]).attr("r", 2).attr("fill", "#fff");
         svg.append("text").attr("class", "hm-home").attr("x", v[0] - 14).attr("y", v[1] - 16).attr("text-anchor", "end").text("VANCOUVER");
-        svg.append("text").attr("class", "hm-city").attr("x", v[0] - 14).attr("y", v[1] - 3).attr("text-anchor", "end").attr("fill", "#D71920").text("ICI DEPUIS 2021");
+        svg.append("text").attr("class", "hm-city").attr("x", v[0] - 14).attr("y", v[1] - 3).attr("text-anchor", "end").attr("fill", "#B93F24").text("ICI DEPUIS 2021");
       }
 
       svg.append("text").attr("class", "hm-label").attr("x", W - 10).attr("y", 14).attr("text-anchor", "end").text("Amérique du Nord · 49°17′N 123°07′O");
@@ -926,77 +971,7 @@ window.addEventListener("DOMContentLoaded", function() {
 });
 </script>
 
-<script>
-(function() {
-  var API_KEY = "AIzaSyDVGyWwJikwEQehY7QMyzMU0taJ_gDEoCE";
-  var CHANNEL_ID = "UC66EAJUbjCbIYMv-jbXIbpg";
-  
-  fetch("https://www.googleapis.com/youtube/v3/search?key=" + API_KEY + "&channelId=" + CHANNEL_ID + "&part=snippet&order=date&maxResults=1&type=video")
-    .then(function(r) { return r.json(); })
-    .then(function(data) {
-      if (!data.items || !data.items.length) return;
-      var v = data.items[0];
-      var vid = v.id.videoId;
-      var title = v.snippet.title;
-      var date = new Date(v.snippet.publishedAt).toLocaleDateString('fr-FR', {day:'numeric',month:'long',year:'numeric'});
-      var thumb = v.snippet.thumbnails.high ? v.snippet.thumbnails.high.url : v.snippet.thumbnails.default.url;
-      
-      var card = document.getElementById('latest-video-card');
-      if (!card) return;
-      card.innerHTML = `
-        <a href="https://www.youtube.com/watch?v=${vid}" target="_blank" style="display:block;text-decoration:none;position:relative">
-          <div style="position:relative;aspect-ratio:16/9;overflow:hidden">
-            <img src="${thumb}" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease"/>
-            <div style="position:absolute;inset:0;background:rgba(11,11,11,0.25)"></div>
-            <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:56px;height:56px;background:#D71920;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(215,25,32,.2)">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
-            </div>
-          </div>
-          <div style="padding:16px 20px">
-            <div style="font-family:'Fraunces',serif;font-size:15px;font-weight:600;color:#FAFAF8;line-height:1.35;margin-bottom:6px">${title}</div>
-            <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:var(--mid);text-transform:uppercase">${date}</div>
-          </div>
-        </a>`;
-    })
-    .catch(function(e) {
-      var card = document.getElementById('latest-video-card');
-      if (card) card.innerHTML = '<div style="padding:20px;text-align:center;font-family:DM Mono,monospace;font-size:9px;color:#5A5A5A;letter-spacing:.1em">Voir la cha&#238;ne YouTube</div>';
-    });
-})();
-</script>
-
-<script>
-document.getElementById('cform').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var btn = document.getElementById('submit-btn');
-  var note = document.getElementById('form-note');
-  btn.textContent = 'Envoi en cours...';
-  btn.style.opacity = '0.7';
-  btn.disabled = true;
-
-  fetch('https://formspree.io/f/xjgjnavj', {
-    method: 'POST',
-    body: new FormData(this),
-    headers: { 'Accept': 'application/json' }
-  }).then(function(r) {
-    if (r.ok) {
-      btn.textContent = 'Message envoyé ! ✓';
-      btn.style.background = '#2a7a2a';
-      btn.style.opacity = '1';
-      note.textContent = 'Merci ! Je te réponds sous 48h.';
-      document.getElementById('cform').reset();
-    } else {
-      btn.textContent = 'Erreur - réessaie';
-      btn.style.opacity = '1';
-      btn.disabled = false;
-    }
-  }).catch(function() {
-    btn.textContent = 'Erreur - réessaie';
-    btn.style.opacity = '1';
-    btn.disabled = false;
-  });
-});
-</script>
+<script src="/stats.js" defer></script>
 
 <script>
 (function(){
